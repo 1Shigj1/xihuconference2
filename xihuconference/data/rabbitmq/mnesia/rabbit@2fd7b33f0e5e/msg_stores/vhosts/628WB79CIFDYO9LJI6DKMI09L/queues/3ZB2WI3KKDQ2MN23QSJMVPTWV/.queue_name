@@ -1,0 +1,3 @@
+VHOST: /
+QUEUE: activity.join.queue
+INDEX: v2

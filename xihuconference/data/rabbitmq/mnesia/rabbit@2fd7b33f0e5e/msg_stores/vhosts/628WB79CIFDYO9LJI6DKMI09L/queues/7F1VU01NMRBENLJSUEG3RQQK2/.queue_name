@@ -1,0 +1,3 @@
+VHOST: /
+QUEUE: dead.letter.queue
+INDEX: v2

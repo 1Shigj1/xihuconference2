@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  # ----------------------------
+  # Redis 服务
+  # ----------------------------
+  redis:
+    image: redis:latest
+    container_name: local-redis
+    restart: always
+    command: redis-server --requirepass 12345678  # 设置与云端一致的密码
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./data/redis:/data
+
+  # ----------------------------
+  # RabbitMQ 服务
+  # ----------------------------
+  rabbitmq:
+    image: rabbitmq:management  # 使用带管理界面的版本
+    container_name: local-rabbitmq
+    restart: always
+    environment:
+      - RABBITMQ_DEFAULT_USER=admin     # 设置账号 (建议与MinIO保持风格统一，或使用默认guest)
+      - RABBITMQ_DEFAULT_PASS=12345678  # 设置密码
+    ports:
+      - "5672:5672"    # 消息通讯端口
+      - "15672:15672"  # 管理后台端口
+    volumes:
+      - ./data/rabbitmq:/var/lib/rabbitmq
+
+  # ----------------------------
+  # MinIO 对象存储服务
+  # ----------------------------
+  minio:
+    image: minio/minio
+    container_name: local-minio
+    restart: always
+    command: server /data --console-address ":9001" # 指定控制台端口为9001
+    environment:
+      - MINIO_ROOT_USER=admin       # 对应 Access Key
+      - MINIO_ROOT_PASSWORD=12345678 # 对应 Secret Key
+    ports:
+      - "9000:9000"  # API 端口 (代码连接用)
+      - "9001:9001"  # 控制台端口 (浏览器访问用)
+    volumes:
+      - ./data/minio:/data

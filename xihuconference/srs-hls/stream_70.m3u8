@@ -1,0 +1,18 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:18
+#EXT-X-TARGETDURATION:7
+#EXTINF:6.310, no desc
+stream_70-18.ts
+#EXTINF:6.314, no desc
+stream_70-19.ts
+#EXTINF:3.510, no desc
+stream_70-20.ts
+#EXTINF:2.058, no desc
+stream_70-21.ts
+#EXT-X-DISCONTINUITY
+#EXTINF:0.556, no desc
+stream_70-22.ts
+#EXT-X-DISCONTINUITY
+#EXTINF:1.730, no desc
+stream_70-23.ts

@@ -1,0 +1,14 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:471
+#EXT-X-TARGETDURATION:7
+#EXTINF:6.312, no desc
+stream_72-471.ts
+#EXTINF:6.315, no desc
+stream_72-472.ts
+#EXTINF:4.040, no desc
+stream_72-473.ts
+#EXTINF:6.306, no desc
+stream_72-474.ts
+#EXTINF:2.240, no desc
+stream_72-475.ts

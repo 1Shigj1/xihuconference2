@@ -1,0 +1,3 @@
+VHOST: /
+QUEUE: order.pay.queue
+INDEX: v2

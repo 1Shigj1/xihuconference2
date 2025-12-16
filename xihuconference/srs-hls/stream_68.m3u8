@@ -1,0 +1,14 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:233
+#EXT-X-TARGETDURATION:7
+#EXTINF:4.042, no desc
+stream_68-233.ts
+#EXTINF:6.305, no desc
+stream_68-234.ts
+#EXTINF:6.315, no desc
+stream_68-235.ts
+#EXTINF:4.046, no desc
+stream_68-236.ts
+#EXTINF:2.012, no desc
+stream_68-237.ts

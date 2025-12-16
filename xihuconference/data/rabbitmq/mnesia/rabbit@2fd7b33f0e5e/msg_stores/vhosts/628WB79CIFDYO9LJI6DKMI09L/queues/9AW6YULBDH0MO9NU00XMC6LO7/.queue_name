@@ -1,0 +1,3 @@
+VHOST: /
+QUEUE: live.stat.queue
+INDEX: v2
